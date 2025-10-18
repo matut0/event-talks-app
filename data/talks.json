@@ -1,0 +1,58 @@
+[
+    {
+        "id": "talk1",
+        "title": "The Future of AI in Software Development",
+        "speakers": ["Dr. Ava Sharma"],
+        "category": ["AI", "Software Engineering", "Future Tech"],
+        "duration": 60,
+        "description": "Explore how artificial intelligence is revolutionizing the software development lifecycle, from automated code generation to intelligent testing."
+    },
+    {
+        "id": "talk2",
+        "title": "Mastering Microservices with Kubernetes",
+        "speakers": ["Ben Carter", "Chloe Davis"],
+        "category": ["Cloud", "DevOps", "Kubernetes"],
+        "duration": 60,
+        "description": "A deep dive into designing, deploying, and managing scalable microservices architectures using Kubernetes."
+    },
+    {
+        "id": "talk3",
+        "title": "Frontend Performance Optimization Techniques",
+        "speakers": ["Liam Green"],
+        "category": ["Frontend", "Web Development", "Performance"],
+        "duration": 60,
+        "description": "Learn advanced techniques to boost your web application's performance, focusing on critical rendering path, lazy loading, and more."
+    },
+    {
+        "id": "lunch",
+        "title": "Lunch Break",
+        "speakers": [],
+        "category": ["Break"],
+        "duration": 60,
+        "description": "Enjoy a delicious lunch and network with fellow attendees."
+    },
+    {
+        "id": "talk4",
+        "title": "Blockchain Beyond Cryptocurrencies",
+        "speakers": ["Sophia Lee"],
+        "category": ["Blockchain", "Distributed Systems", "Innovation"],
+        "duration": 60,
+        "description": "Discover the diverse applications of blockchain technology in various industries, from supply chain to healthcare."
+    },
+    {
+        "id": "talk5",
+        "title": "Secure Coding Practices for Web Applications",
+        "speakers": ["Ethan Brown", "Olivia White"],
+        "category": ["Security", "Web Development", "Best Practices"],
+        "duration": 60,
+        "description": "Understand common web vulnerabilities and implement secure coding practices to protect your applications and user data."
+    },
+    {
+        "id": "talk6",
+        "title": "Data Science with Python: A Practical Approach",
+        "speakers": ["Noah Taylor"],
+        "category": ["Data Science", "Python", "Machine Learning"],
+        "duration": 60,
+        "description": "A hands-on session on using Python libraries like Pandas, NumPy, and Scikit-learn for data analysis and machine learning."
+    }
+]
